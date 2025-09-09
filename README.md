@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Modern Web Application
 
-## Getting Started
+A production-ready web application built with Next.js 14+, TypeScript, Tailwind CSS, and modern development practices.
 
-First, run the development server:
+## Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+* Next.js 14+ with App Router
+* TypeScript with strict mode
+* Tailwind CSS for styling
+* ESLint & Prettier for code quality
+* Husky & Lint-staged for pre-commit hooks
+* Dark mode support
+* SEO optimization with meta tags and OpenGraph
+* Security headers configured for production
+* Bundle analysis for performance monitoring
+* Internationalization ready
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Prerequisites
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+* Node.js 18.17.0 or higher
+* npm 9.0.0 or higher (or yarn/pnpm)
+* Git
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Installation
 
-## Learn More
+1. Clone the repository
+2. Install dependencies with `npm install`
+3. Set up environment variables with `npm run prepare`
 
-To learn more about Next.js, take a look at the following resources:
+## Development
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Run `npm run dev` to start the development server.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Project Structure
 
-## Deploy on Vercel
+* `public/` - Static files
+* `src/`
+	+ `app/` - App Router pages and layouts
+	+ `components/` - React components
+	+ `lib/` - Utility functions and libraries
+	+ `hooks/` - Custom React hooks
+	+ `types/` - TypeScript type definitions
+	+ `styles/` - Global styles
+	+ `config/` - Configuration files
+	+ `utils/` - Helper functions
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Deployment
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The app can be deployed to any platform that supports Node.js. See the Vercel documentation for more information.
+
+## Security
+
+Security headers are configured in `next.config.js`.
+## Performance
+
+* Bundle analysis available with `npm run analyze`
+* Image optimization configured
+* Font optimization with next/font
+* Lazy loading for components
+* API route caching strategies
